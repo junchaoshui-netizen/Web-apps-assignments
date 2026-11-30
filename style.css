@@ -1,0 +1,197 @@
+/* This controls the overall style of my website */
+
+
+/* This sets the font, colors, and spacing for the whole page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef4fb;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+
+/* This styles the top part of my website */
+header {
+    background-color: #e0eb93;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* This adds some space around my navigation links */
+nav {
+    margin-top: 15px;
+}
+
+
+/* This changes how my navigation links look */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+
+/* This underlines a link when I move my mouse over it */
+nav a:hover {
+    text-decoration: underline;
+}
+
+
+/* This controls the size and position of the main content */
+main {
+    width: 80%;
+    max-width: 900px;
+    margin: 20px auto;
+}
+
+
+/* This makes each section look like its own box */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+
+/* This changes the size of the main heading */
+h1 {
+    font-size: 36px;
+}
+
+
+/* This styles the smaller headings on my pages */
+h2 {
+    color: #526d8f;
+    border-bottom: 2px solid #b8c9dc;
+    padding-bottom: 5px;
+}
+
+
+/* This makes my paragraphs easier to read */
+p {
+    line-height: 1.6;
+}
+
+
+/* This adds more space between the items in my lists */
+ul,
+ol {
+    line-height: 1.8;
+}
+
+
+/* This controls the size and position of my image */
+img {
+    width: 300px;
+    max-width: 100%;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+}
+
+
+/* This changes the color of my links */
+a {
+    color: #e6f07d;
+}
+
+
+/* This controls the size and layout of my table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+
+/* This adds borders and spacing to my table */
+th,
+td {
+    border: 1px solid #e8ea84;
+    padding: 10px;
+    text-align: left;
+}
+
+
+/* This styles the top row of my table */
+th {
+    background-color: #dddd77;
+    color: white;
+}
+
+
+/* This controls how my contact form is arranged */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* This styles the labels in my contact form */
+label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+
+/* This styles the text boxes and dropdown menu */
+input,
+textarea,
+select {
+    padding: 10px;
+    margin-bottom: 10px;
+    font-size: 16px;
+    border: 1px solid #b8c9dc;
+    border-radius: 4px;
+}
+
+
+/* This styles the groups of choices in my form */
+fieldset {
+    margin-top: 15px;
+    padding: 15px;
+    border: 1px solid #b8c9dc;
+}
+
+
+/* This keeps the labels next to the choices */
+fieldset label {
+    display: inline;
+    margin-right: 15px;
+    font-weight: normal;
+}
+
+
+/* This styles my submit button */
+button {
+    margin-top: 20px;
+    padding: 12px;
+    font-size: 16px;
+    background-color: #526d8f;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* This changes the button when I move my mouse over it */
+button:hover {
+    background-color: #3f5875;
+}
+
+
+/* This styles the bottom part of my website */
+footer {
+    background-color: #526d8f;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Practice Page</title>
+</head>
+<body>
+
+    <!-- Dynamic Greeting based on the time of day -->
+    <h3>Example 3: Show Greeting & Time</h3>
+    <div id="greetingOutput"></div>
+
+    <button onclick="setButtonText()">Click Here For Time</button> 
+    <div id="buttonClickText"></div>
+
+    <!-- Example 4: Sum of Two Numbers -->
+    <h3>Example 4: Add Two Numbers</h3>
+    <div>
+        <label for="number1">First Number:</label>
+        <input type="number" id="number1" placeholder="Type first number">
+    </div>
+    <br>
+    <div>
+        <label for="number2">Second Number:</label>
+        <input type="number" id="number2" placeholder="Type second number">
+    </div>
+    <br>
+    <button onclick="findSum()">Calculate Sum</button>
+
+    <h4>Result: <span id="sumOutput"></span></h4>
+
+    <h3>Example 5: Get String Length</h3>
+    <div>
+        <label for="entry"></label>
+        <input type="text" id="entry" placeholder="Type some text here">
+    </div>
+    <br>
+    <button onclick="getStringLength()">Check Length</button>
+    <h4>Text Length: <span id="stringLengthOutput"></span></h4>
+
+    <h3>Example 6: Toggle Password Visibility</h3>
+    <div>
+        <label for="Password"></label>
+        <input type="password" id="Password" placeholder="Type your password">
+    </div>
+    <br>
+    <input type="checkbox" id="showPassword" onclick="togglePassword()">
+    <label for="showPassword">Show Password</label>
+
+    <h3>Example 7: Change Style</h3>
+    <div>
+        <p id="changeText">This text will change its font, color, and size.</p>
+        <button onclick="changeFont()">Change Style</button>
+    </div>
+
+    <h3>Example 8: Show and Hide Message</h3>
+    <div>
+        <button onclick="toggleText()">Toggle Message</button>
+        <p id="toggleMessage">Hello! This is a toggle message.</p>
+    </div>
+
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="index.css"> 
+</body>
+</html>

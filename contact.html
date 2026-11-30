@@ -1,0 +1,113 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Set up the page -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get in Touch</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Website heading -->
+    <header>
+        <h1>Let's Connect!</h1>
+        
+        <!-- Links to other pages -->
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main page content -->
+    <main>
+
+        <!-- Contact details -->
+        <section>
+            <h2>Contact Information</h2>
+
+            <p>
+                Welcome to my contact page!
+                You can use the form below to send me a message.
+            </p >
+
+            <p>
+                Email: junchao_shui@s.thevillgeschool.com
+            </p >
+        </section>
+
+        <!-- Message form -->
+        <section>
+            <h2>Write a Message</h2>
+
+            <form>
+
+                <!-- Visitor's name -->
+                <label for="visitor-name">Name:</label>
+                <br>
+                <input type="text" id="visitor-name" name="visitor-name"
+                       placeholder="Enter your name">
+                <br><br>
+
+                <!-- Visitor's email -->
+                <label for="visitor-email">Email Address:</label>
+                <br>
+                <input type="email" id="visitor-email" name="visitor-email"
+                       placeholder="Enter your email">
+                <br><br>
+
+                <!-- Choose a topic -->
+                <label for="topic">Choose a Topic:</label>
+                <br>
+                <select id="topic" name="topic">
+                    <option value="daily">Daily Question</option>
+                    <option value="reslife">Reslife</option>
+                    <option value="coding">Coding</option>
+                    <option value="club">Club</option>
+                </select>
+                <br><br>
+
+                <!-- How the visitor found the website -->
+                <p>Where did you hear about this website?</p >
+
+                <input type="radio" id="class" name="source" value="school">
+                <label for="scholl">School</label>
+
+                <input type="radio" id="social" name="source" value="tiktok">
+                <label for="tiktok">Tik Tok</label>
+
+                <input type="radio" id="other-source" name="source" value="other">
+                <label for="other-source">Other</label>
+
+                <br><br>
+
+                <!-- Write the message -->
+                <label for="visitor-message">Message:</label>
+                <br>
+                <textarea id="visitor-message" name="visitor-message"
+                          rows="10" cols="35"
+                          placeholder="Typing"></textarea>
+
+                <br><br>
+
+                <!-- Send the form -->
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Bottom of the page -->
+    <footer>
+        <p>GOOD DAY</p >
+    </footer>
+
+</body>
+</html>
+```
