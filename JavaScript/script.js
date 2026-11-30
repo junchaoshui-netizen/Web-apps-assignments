@@ -1,12 +1,12 @@
 function setGreeting() {
-    let now = new Date();//built in class in javascript
-    console.log("I am printing time now: " + now.getHours());
+    let now = new Date(); // Get current date and time
+    console.log("Current hour: " + now.getHours());
 
     let hours = now.getHours();
 
-    //Good morning - < 12
-    //Good afternoon - 12 to 18
-    //Good night - 18 to 24
+    // Good morning - less than 12
+    // Good afternoon - 12 to 18
+    // Good night - 18 to 24
 
     if (hours < 12) {
         console.log("Good morning");
@@ -18,9 +18,8 @@ function setGreeting() {
         console.log("Good night");
     }
 
-    
+    // Set the greeting text on the page
     document.getElementById("greetingOutput").textContent = greeting;
-    
 }
 
 window.onload = function () {
@@ -28,44 +27,51 @@ window.onload = function () {
 }
 
 function setButtonText() {
-    document.getElementById("buttonClickText").textContent = "The time right now is " + new Date().toLocaleTimeString();// This line sets the text content of the element with id "buttonClickText" to display the current time in a localized format.
+    // Show current time when button is clicked
+    document.getElementById("buttonClickText").textContent = "The time right now is " + new Date().toLocaleTimeString();
 }
 
 function findSum() {
-    
-    let num1 = document.getElementById("number1").value;// Get the value of the input field with id "number1"
-    let num2 = document.getElementById("number2").value;// Get the value of the input field with id "number2"
+    // Get numbers from input boxes
+    let num1 = document.getElementById("number1").value;
+    let num2 = document.getElementById("number2").value;
 
-    
+    // Add numbers together
     let sum = parseFloat(num1) + parseFloat(num2);
-  
-        document.getElementById("sumOutput").textContent = sum; // Display the sum in the element with id "sumOutput"
-    
+
+    // Show the result
+    document.getElementById("sumOutput").textContent = sum;
 }
 
 function getStringLength() {
-    let text = document.getElementById("entry").value; // Get the value of the input field with id "entry"
-    let length = text.length; // Get the length of the string
+    // Get text from input box
+    let text = document.getElementById("entry").value; 
+    let length = text.length; // Count the letters
 
-    document.getElementById("stringLengthOutput").textContent = length; // Display the length in the element with id "stringLengthOutput"
+    // Show the length
+    document.getElementById("stringLengthOutput").textContent = length; 
 }
 
-function togglePassword(){ // This function toggles the visibility of the password input field.
+function togglePassword() { 
+    // Show or hide password
     let passwordInput = document.getElementById("Password");
-    if (passwordInput.type === "password") { // If the current type of the input field is "password", change it to "text" to show the password.
-        passwordInput.type = "text";
+    
+    if (passwordInput.type === "password") { 
+        passwordInput.type = "text"; // Show password
     } else {
-        passwordInput.type = "password";// If the current type of the input field is "text", change it back to "password" to hide the password.
+        passwordInput.type = "password"; // Hide password
     }
 }
 
 function changeFont() {
-    changeText.style.fontFamily = "Arial, sans-serif";// This line changes the font family of the element with id "changeText" to Arial, with a fallback to sans-serif if Arial is not available.
-    changeText.style.color = "blue";// This line changes the text color of the element with id "changeText" to blue.
-    changeText.style.fontSize = "50px";// This line changes the font size of the element with id "changeText" to 50 pixels.
+    // Change style of the text element
+    changeText.style.fontFamily = "Arial, sans-serif";
+    changeText.style.color = "blue";
+    changeText.style.fontSize = "50px";
 }
 
 function toggleText() {
+    // Show or hide message
     let text = document.getElementById("toggleMessage");
-    text.hidden = !text.hidden;// This line toggles the hidden property of the text element. If it's currently hidden, it will be shown, and if it's currently shown, it will be hidden.
+    text.hidden = !text.hidden; 
 }
