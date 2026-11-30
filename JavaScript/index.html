@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- Dynamic Greeting based on the time of day -->
+    <h3> Example 3: Find exact time</h3>
+    <div id="greetingOutput"></div>
+
+    <button onclick="setButtonText()">Click Me For Time</button> 
+    <div id="buttonClickText"></div>
+
+    <!-- Example 4: Sum of Two Numbers -->
+    <h3>Example 4: Find Sum</h3>
+    <div>
+        <label for="number1">Number 1:</label>
+        <input type="number" id="number1" placeholder="Enter first number">
+    </div>
+    <br>
+    <div>
+        <label for="number2">Number 2:</label>
+        <input type="number" id="number2" placeholder="Enter second number">
+    </div>
+    <br>
+    <button onclick="findSum()">Find Sum</button>
+
+    <h4>Result: <span id="sumOutput"></span></h4>
+
+    <h3>Example 5: JavaScript string. Click the "Try it" button to get length of the text in the text field.</h3>
+    <div>
+        <label for="entry"></label>
+        <input type="text" id="entry">
+    </div>
+    <br>
+    <button onclick="getStringLength()">Try it</button>
+    <h4>Length of the text: <span id="stringLengthOutput"></span></h4>
+
+    <h3>Example 6: Toggle Password Display</h3>
+    <div>
+        <label for="password"></label>
+        <input type="password" id="Password" placeholder="Enter your password">
+    </div>
+    <br>
+    <input type="checkbox" id="showPassword" onclick="togglePassword()">
+    <label for="showPassword">Show Password</label>
+
+    <h3>Example 7: Change font size and color</h3>
+    <div>
+        <p id="changeText">This is a sample text to demonstrate font size and color changes.</p >
+        <button onclick="changeFont()">Click Me</button>
+    </div>
+
+    <h3>Example 8: Hide/Show HTML elements</h3>
+    <div>
+        <button onclick="toggleText()">Toggle Display!</button>
+        <p id="toggleMessage">This is a moody message!</p >
+    </div>
+
+    <script src="script.js"></script>
+    <script src="index.css"></script>
+</body>
+</html>
