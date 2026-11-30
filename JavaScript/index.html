@@ -3,64 +3,64 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>JavaScript Practice Page</title>
 </head>
 <body>
 
     <!-- Dynamic Greeting based on the time of day -->
-    <h3> Example 3: Find exact time</h3>
+    <h3>Example 3: Show Greeting & Time</h3>
     <div id="greetingOutput"></div>
 
-    <button onclick="setButtonText()">Click Me For Time</button> 
+    <button onclick="setButtonText()">Click Here For Time</button> 
     <div id="buttonClickText"></div>
 
     <!-- Example 4: Sum of Two Numbers -->
-    <h3>Example 4: Find Sum</h3>
+    <h3>Example 4: Add Two Numbers</h3>
     <div>
-        <label for="number1">Number 1:</label>
-        <input type="number" id="number1" placeholder="Enter first number">
+        <label for="number1">First Number:</label>
+        <input type="number" id="number1" placeholder="Type first number">
     </div>
     <br>
     <div>
-        <label for="number2">Number 2:</label>
-        <input type="number" id="number2" placeholder="Enter second number">
+        <label for="number2">Second Number:</label>
+        <input type="number" id="number2" placeholder="Type second number">
     </div>
     <br>
-    <button onclick="findSum()">Find Sum</button>
+    <button onclick="findSum()">Calculate Sum</button>
 
     <h4>Result: <span id="sumOutput"></span></h4>
 
-    <h3>Example 5: JavaScript string. Click the "Try it" button to get length of the text in the text field.</h3>
+    <h3>Example 5: Get String Length</h3>
     <div>
         <label for="entry"></label>
-        <input type="text" id="entry">
+        <input type="text" id="entry" placeholder="Type some text here">
     </div>
     <br>
-    <button onclick="getStringLength()">Try it</button>
-    <h4>Length of the text: <span id="stringLengthOutput"></span></h4>
+    <button onclick="getStringLength()">Check Length</button>
+    <h4>Text Length: <span id="stringLengthOutput"></span></h4>
 
-    <h3>Example 6: Toggle Password Display</h3>
+    <h3>Example 6: Toggle Password Visibility</h3>
     <div>
-        <label for="password"></label>
-        <input type="password" id="Password" placeholder="Enter your password">
+        <label for="Password"></label>
+        <input type="password" id="Password" placeholder="Type your password">
     </div>
     <br>
     <input type="checkbox" id="showPassword" onclick="togglePassword()">
     <label for="showPassword">Show Password</label>
 
-    <h3>Example 7: Change font size and color</h3>
+    <h3>Example 7: Change Style</h3>
     <div>
-        <p id="changeText">This is a sample text to demonstrate font size and color changes.</p >
-        <button onclick="changeFont()">Click Me</button>
+        <p id="changeText">This text will change its font, color, and size.</p>
+        <button onclick="changeFont()">Change Style</button>
     </div>
 
-    <h3>Example 8: Hide/Show HTML elements</h3>
+    <h3>Example 8: Show and Hide Message</h3>
     <div>
-        <button onclick="toggleText()">Toggle Display!</button>
-        <p id="toggleMessage">This is a moody message!</p >
+        <button onclick="toggleText()">Toggle Message</button>
+        <p id="toggleMessage">Hello! This is a toggle message.</p>
     </div>
 
     <script src="script.js"></script>
-    <script src="index.css"></script>
+    <link rel="stylesheet" href="index.css"> 
 </body>
 </html>
